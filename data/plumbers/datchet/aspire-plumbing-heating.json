@@ -1,0 +1,39 @@
+{
+  "id": "aspire-plumbing-heating",
+  "name": "Aspire Plumbing & Heating",
+  "tagline": "5-star plumbing and heating — aspiring to better every time",
+  "contact": {
+    "email": "info@aspireplumbing.co.uk",
+    "phone": "07403 691055"
+  },
+  "address": {
+    "city": "Addlestone",
+    "state": "Surrey",
+    "postcode": "KT15 1UG",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Shower Installation",
+      "description": "Supply and fitting of electric, mixer, and power showers.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "Water Damage Repairs",
+      "description": "Assessment and repair of damage caused by leaks and water ingress.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "Aspire Plumbing & Heating serves West Sussex, East Sussex, Surrey, South and Greater London, and surrounding areas from our base in Addlestone. A perfect 5.0/5 rating from our first customers reflects our commitment to outstanding workmanship and service.",
+  "ratings": {
+    "score": 5.0,
+    "reviewCount": 11,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Addlestone", "Surrey", "West Sussex", "East Sussex", "Greater London", "Datchet"],
+  "branding": {
+    "primaryColor": "#0891b2",
+    "accentColor": "#a3e635",
+    "logoUrl": "https://assets.trustatrader.com/logo-snip.rgwwz9.view.igo.jpg"
+  }
+}

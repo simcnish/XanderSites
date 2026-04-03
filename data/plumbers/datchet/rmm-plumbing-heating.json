@@ -1,0 +1,49 @@
+{
+  "id": "rmm-plumbing-heating",
+  "name": "RMM Plumbing & Heating",
+  "tagline": "Quality plumbing and heating across Windsor and the Thames Valley",
+  "contact": {
+    "email": "info@rmmplumbing.co.uk",
+    "phone": "07360 279084"
+  },
+  "address": {
+    "city": "Windsor",
+    "state": "Berkshire",
+    "postcode": "SL4 5ST",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Central Heating Repiping",
+      "description": "Full repiping of heating systems — old or dated pipework replaced cleanly and efficiently.",
+      "price": { "amount": 0, "unit": "quote required" }
+    },
+    {
+      "name": "Towel Rail Installation & Repair",
+      "description": "Supply, fitting, and repair of heated towel rails.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "Toilet Repairs",
+      "description": "Cistern, flush, and seal repairs for all toilet types.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "General Plumbing",
+      "description": "Comprehensive domestic plumbing across Windsor, Maidenhead, Slough, Reading, and High Wycombe.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "RMM Plumbing & Heating covers Windsor, Maidenhead, Slough, Reading, High Wycombe, and all surrounding areas. Known for tidy, high-quality workmanship, we hold a 4.96/5 rating from 64 verified customer reviews.",
+  "ratings": {
+    "score": 4.96,
+    "reviewCount": 64,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Windsor", "Maidenhead", "Slough", "Reading", "High Wycombe", "Datchet"],
+  "branding": {
+    "primaryColor": "#7c3aed",
+    "accentColor": "#f59e0b",
+    "logoUrl": "https://assets.trustatrader.com/logo.id2eyq.view.uyu.jpg"
+  }
+}

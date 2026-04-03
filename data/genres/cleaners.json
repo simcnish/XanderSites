@@ -1,0 +1,10 @@
+{
+  "id": "cleaners",
+  "label": "Cleaning Services",
+  "hero": {
+    "imageUrl": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=1600&auto=format&fit=crop",
+    "overlayOpacity": 0.6
+  },
+  "trustSignals": ["DBS Checked", "Fully Insured", "Eco-Friendly Products"],
+  "keywords": ["cleaning", "domestic cleaning", "end of tenancy", "commercial cleaning", "deep clean"]
+}

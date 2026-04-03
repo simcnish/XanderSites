@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(node -e \":*)",
+      "Bash(node scripts/build-site.js plumbers/datchet/murrays-plumbing)",
+      "Bash(start \"C:\\\\Users\\\\0122645\\\\source\\\\XanderSites\\\\sites\\\\plumbers\\\\datchet\\\\murrays-plumbing\\\\index.html\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{redirect_url}\" \"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&auto=format&fit=crop\")",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(while read:*)",
+      "Bash(do echo:*)",
+      "Bash(node scripts/preview-site.js --all)",
+      "Bash(do node:*)",
+      "Bash(for port:*)",
+      "Bash(do)",
+      "Bash(curl -s -o /dev/null -w \"Port $port: %{http_code}\\\\n\" \"http://localhost:$port/\")",
+      "Bash(done)",
+      "WebFetch(domain:www.pexels.com)",
+      "WebFetch(domain:pixabay.com)",
+      "Bash(start \"\" \"https://www.pexels.com/video/a-person-doing-plumbing-7584762/\")",
+      "Bash(node scripts/build-site.js \"plumbers/datchet/0800-homefix\")",
+      "Bash(node scripts/build-site.js \"plumbers/datchet/your-local-plumber-windsor\")",
+      "Bash(curl -s -o /dev/null -w \"Port 4000: %{http_code}\\\\n\" \"http://localhost:4000/\")"
+    ]
+  }
+}

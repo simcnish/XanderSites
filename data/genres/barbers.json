@@ -1,0 +1,10 @@
+{
+  "id": "barbers",
+  "label": "Barbers & Hair Salons",
+  "hero": {
+    "imageUrl": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600&auto=format&fit=crop",
+    "overlayOpacity": 0.6
+  },
+  "trustSignals": ["NVQ Qualified", "Walk-ins Welcome", "5-Star Rated"],
+  "keywords": ["barber", "haircut", "hair salon", "grooming", "styling"]
+}

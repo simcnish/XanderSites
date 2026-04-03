@@ -1,0 +1,39 @@
+{
+  "id": "tap-flow-plumbing-heating",
+  "name": "Tap-Flow Plumbing & Heating",
+  "tagline": "Multi-trade plumbing and heating across Berkshire and beyond",
+  "contact": {
+    "email": "info@tapflowplumbing.co.uk",
+    "phone": "07307 243264"
+  },
+  "address": {
+    "city": "Slough",
+    "state": "Berkshire",
+    "postcode": "SL1 2HU",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Plumbing Installation & Repair",
+      "description": "Full range of domestic and commercial plumbing installations and repairs.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "Heating Systems",
+      "description": "Boiler servicing, central heating installation, and radiator work.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "Tap-Flow Plumbing & Heating delivers multi-purpose plumbing and heating services throughout Berkshire, Buckinghamshire, and Middlesex. Rated 4.9/5 from 195 verified reviews, we are a trusted name across the region.",
+  "ratings": {
+    "score": 4.9,
+    "reviewCount": 195,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Slough", "Berkshire", "Buckinghamshire", "Middlesex", "Datchet"],
+  "branding": {
+    "primaryColor": "#0f766e",
+    "accentColor": "#f97316",
+    "logoUrl": "https://assets.trustatrader.com/tap-flow-logo.abi9ib.view.cdg.jpg"
+  }
+}

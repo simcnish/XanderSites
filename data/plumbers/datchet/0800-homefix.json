@@ -1,0 +1,39 @@
+{
+  "id": "0800-homefix",
+  "name": "0800 Homefix Ltd",
+  "tagline": "Emergency plumbing and home repairs — call us anytime",
+  "contact": {
+    "email": "info@0800homefix.co.uk",
+    "phone": "07360 278675"
+  },
+  "address": {
+    "city": "Ascot",
+    "state": "Berkshire",
+    "postcode": "SL5 9DL",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Emergency Plumbing Repairs",
+      "description": "Rapid response to plumbing emergencies including leaks, burst pipes, and flooding.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "Mixer Tap Installation",
+      "description": "Supply and fitting of mixer taps for kitchens and bathrooms.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "0800 Homefix Ltd delivers emergency plumbing services across Surrey and West London, with coverage extending to Ascot, Datchet, and surrounding Berkshire areas. Highly rated at 4.82/5 with 623 customer reviews — one of the most reviewed providers in the region.",
+  "ratings": {
+    "score": 4.82,
+    "reviewCount": 623,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Ascot", "Surrey", "West London", "Datchet", "Berkshire"],
+  "branding": {
+    "primaryColor": "#059669",
+    "accentColor": "#f97316",
+    "logoUrl": "https://assets.trustatrader.com/logo-4.bvy73t.view.24u.jpg"
+  }
+}

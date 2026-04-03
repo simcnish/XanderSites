@@ -1,0 +1,68 @@
+---
+import business from '../data/business.json';
+const year = business.established ? new Date(business.established).getFullYear() : null;
+const yearsInBusiness = year ? new Date().getFullYear() - year : null;
+const ratings = (business as any).ratings ?? null;
+const serviceArea: string[] = (business as any).serviceArea ?? [];
+
+const stats: { value: string; label: string }[] = [];
+if (yearsInBusiness) stats.push({ value: yearsInBusiness + '+', label: 'Years in Business' });
+if (ratings?.reviewCount) stats.push({ value: ratings.reviewCount.toLocaleString(), label: 'Happy Customers' });
+if (serviceArea.length > 0) stats.push({ value: serviceArea.length + '+', label: 'Areas Covered' });
+stats.push({ value: '100%', label: 'Satisfaction Guaranteed' });
+---
+
+<section class="stats-band">
+  <div class="stats-inner" data-reveal-group>
+    {stats.map(stat => (
+      <div class="stat-item">
+        <span class="stat-val">{stat.value}</span>
+        <span class="stat-lbl">{stat.label}</span>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .stats-band {
+    background: var(--color-accent);
+    padding: 0;
+  }
+  .stats-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .stat-item {
+    flex: 1;
+    min-width: 150px;
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    border-right: 1px solid rgba(255,255,255,0.25);
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-val {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1;
+  }
+  .stat-lbl {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.8);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  @media (max-width: 640px) {
+    .stat-item { padding: 1.25rem 1rem; min-width: 130px; }
+    .stat-val { font-size: 1.8rem; }
+  }
+</style>

@@ -1,0 +1,39 @@
+{
+  "id": "shoosmith-heating-plumbing",
+  "name": "Shoosmith Heating & Plumbing",
+  "tagline": "Heating system specialists serving Surrey and the South East",
+  "contact": {
+    "email": "info@shoosmiths-plumbing.co.uk",
+    "phone": "07307 210819"
+  },
+  "address": {
+    "city": "Chertsey",
+    "state": "Surrey",
+    "postcode": "KT16 0JH",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Heating System Upgrades",
+      "description": "Modernisation and upgrade of existing heating systems for improved efficiency.",
+      "price": { "amount": 0, "unit": "quote required" }
+    },
+    {
+      "name": "Heating Repairs",
+      "description": "Diagnosis and repair of central heating faults, boilers, and radiators.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "Shoosmith Heating & Plumbing operates within a 15-mile radius of Chertsey, covering Guildford, Woking, Staines, Egham, and the wider Surrey area including Datchet. Rated 4.94/5 from 85 verified reviews, we specialise in high-quality heating system work.",
+  "ratings": {
+    "score": 4.94,
+    "reviewCount": 85,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Chertsey", "Guildford", "Woking", "Staines", "Egham", "Datchet", "Surrey"],
+  "branding": {
+    "primaryColor": "#4f46e5",
+    "accentColor": "#f59e0b",
+    "logoUrl": "https://assets.trustatrader.com/shoosmith-logo-crop.vflgkr.view.zrf.jpg"
+  }
+}

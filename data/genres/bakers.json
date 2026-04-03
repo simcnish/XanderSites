@@ -1,0 +1,10 @@
+{
+  "id": "bakers",
+  "label": "Bakeries & Patisseries",
+  "hero": {
+    "imageUrl": "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1600&auto=format&fit=crop",
+    "overlayOpacity": 0.55
+  },
+  "trustSignals": ["Hygiene Rating 5", "Locally Sourced", "Baked Fresh Daily"],
+  "keywords": ["bakery", "bread", "pastry", "cakes", "artisan"]
+}

@@ -1,0 +1,191 @@
+---
+import business from '../data/business.json';
+const certifications: string[] = (business as any).certifications ?? [];
+---
+
+<section class="why-us" id="why-us">
+  <div class="container">
+    <div class="section-intro" data-reveal>
+      <span class="section-label">Why Choose Us</span>
+      <h2>Built on Trust, Delivered with Expertise</h2>
+    </div>
+
+    <div class="benefits" data-reveal-group>
+      <div class="benefit">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <h3>Fully Licensed &amp; Insured</h3>
+          <p>All our engineers are fully qualified and carry comprehensive insurance, giving you complete peace of mind.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <h3>Rapid Response Times</h3>
+          <p>Emergency callouts accepted around the clock. We aim to be with you within the hour for urgent work.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <h3>Transparent Pricing</h3>
+          <p>No hidden costs, ever. We provide clear written quotes before work begins so you know exactly what to expect.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <h3>Guaranteed Workmanship</h3>
+          <p>We stand behind every job we complete. All work is fully guaranteed and we'll come back if anything isn't right.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <h3>Local &amp; Trusted Team</h3>
+          <p>We're your neighbours. Locally based engineers who care about the community they serve.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <h3>Tidy &amp; Respectful</h3>
+          <p>We treat your home like our own — protective covers laid down, job site cleaned up, nothing left behind.</p>
+        </div>
+      </div>
+    </div>
+
+    {certifications.length > 0 && (
+      <div class="certs" data-reveal>
+        <span class="certs-label">Accreditations &amp; Certifications</span>
+        <div class="cert-tags">
+          {certifications.map(cert => (
+            <span class="cert-tag">
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              {cert}
+            </span>
+          ))}
+        </div>
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .why-us {
+    background: #fff;
+    padding: 5rem 1.5rem;
+  }
+  .container { max-width: var(--max-width); margin: 0 auto; }
+
+  .section-intro {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-accent);
+    margin-bottom: 0.75rem;
+  }
+  .section-intro h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    color: var(--color-primary);
+  }
+
+  .benefits {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .benefit {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 1px solid #e5e7eb;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .benefit:hover {
+    border-color: color-mix(in srgb, var(--color-primary) 30%, white);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+
+  .benefit-icon {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    background: color-mix(in srgb, var(--color-primary) 8%, white);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+  }
+
+  .benefit-text { display: flex; flex-direction: column; gap: 0.4rem; }
+  .benefit-text h3 { font-size: 1.05rem; color: var(--color-text); }
+  .benefit-text p { font-size: 0.88rem; color: var(--color-muted); line-height: 1.6; font-family: 'Inter', sans-serif; }
+
+  .certs {
+    margin-top: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  .certs-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-muted);
+  }
+  .cert-tags { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
+  .cert-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: color-mix(in srgb, var(--color-primary) 6%, white);
+    color: var(--color-primary);
+    border: 1px solid color-mix(in srgb, var(--color-primary) 20%, white);
+    border-radius: 999px;
+    padding: 0.4rem 1rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+</style>

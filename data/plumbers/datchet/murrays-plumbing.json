@@ -1,0 +1,48 @@
+{
+  "id": "murrays-plumbing",
+  "name": "Murray's Plumbing",
+  "tagline": "Fast, reliable plumbing — done right the first time",
+  "established": "2008-03-15",
+  "contact": {
+    "email": "murray@murraysplumbing.com.au",
+    "phone": "0412 345 678",
+    "website": "https://murraysplumbing.com.au"
+  },
+  "address": {
+    "street": "42 Tradesman Way",
+    "city": "Geelong",
+    "state": "VIC",
+    "postcode": "3220",
+    "country": "Australia"
+  },
+  "services": [
+    {
+      "name": "Emergency Repairs",
+      "description": "24/7 response for burst pipes, blocked drains, and leaks.",
+      "price": { "amount": 120, "unit": "per hour" }
+    },
+    {
+      "name": "Hot Water Systems",
+      "description": "Supply and installation of gas, electric, and solar hot water units.",
+      "price": { "amount": 0, "unit": "from $800" }
+    },
+    {
+      "name": "Bathroom Renovations",
+      "description": "Full bathroom fit-outs including tiling, fixtures, and waterproofing.",
+      "price": { "amount": 0, "unit": "quote required" }
+    },
+    {
+      "name": "Drain Cleaning",
+      "description": "High-pressure jetting and CCTV inspection for stubborn blockages.",
+      "price": { "amount": 180, "unit": "fixed" }
+    }
+  ],
+  "about": "Murray's Plumbing has been serving Geelong and surrounds since 2008. Fully licensed and insured, we pride ourselves on honest pricing, tidy workmanship, and same-day availability for urgent jobs.",
+  "social": {
+    "facebook": "https://facebook.com/murraysplumbing"
+  },
+  "branding": {
+    "primaryColor": "#1e40af",
+    "accentColor": "#f59e0b"
+  }
+}

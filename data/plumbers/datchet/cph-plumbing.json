@@ -1,0 +1,40 @@
+{
+  "id": "cph-plumbing",
+  "name": "CPH Plumbing Ltd",
+  "tagline": "Friendly, family-run plumbing — established since 1980",
+  "established": "1980-01-01",
+  "contact": {
+    "email": "info@cphplumbing.co.uk",
+    "phone": "07307 212240"
+  },
+  "address": {
+    "city": "Beaconsfield",
+    "state": "Buckinghamshire",
+    "postcode": "HP9 1LX",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Heating System Installation",
+      "description": "New central heating installations and system upgrades for domestic properties.",
+      "price": { "amount": 0, "unit": "quote required" }
+    },
+    {
+      "name": "Plumbing Maintenance",
+      "description": "General plumbing maintenance, repairs, and emergency callouts.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "CPH Plumbing Ltd (trading also as Brian Henry Plumbing Services) is a small, friendly family-run business established since 1980. Based in Beaconsfield, Buckinghamshire, we bring decades of trusted expertise to every job. Rated 4.95/5 from 85 verified reviews.",
+  "ratings": {
+    "score": 4.95,
+    "reviewCount": 85,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Beaconsfield", "Buckinghamshire", "Maidenhead", "Datchet"],
+  "branding": {
+    "primaryColor": "#1e40af",
+    "accentColor": "#16a34a",
+    "logoUrl": "https://assets.trustatrader.com/cph-plumbing-ltd-logo.zaddgw.view.feh.jpg"
+  }
+}

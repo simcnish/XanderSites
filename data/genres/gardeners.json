@@ -1,0 +1,10 @@
+{
+  "id": "gardeners",
+  "label": "Gardeners & Landscapers",
+  "hero": {
+    "imageUrl": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1600&auto=format&fit=crop",
+    "overlayOpacity": 0.55
+  },
+  "trustSignals": ["Fully Insured", "RHS Trained", "Free Quotes"],
+  "keywords": ["gardener", "landscaping", "lawn care", "garden design", "planting"]
+}

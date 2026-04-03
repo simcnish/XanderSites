@@ -1,0 +1,90 @@
+---
+import business from '../data/business.json';
+const logoUrl = (business as any).branding?.logoUrl ?? null;
+---
+
+<header class="site-header">
+  {(business.contact.phone || business.contact.email) && (
+    <div class="top-bar">
+      <div class="top-bar-inner">
+        <div class="top-contacts">
+          {business.contact.phone && (
+            <a href={'tel:' + business.contact.phone} class="top-link">
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+              {business.contact.phone}
+            </a>
+          )}
+          {business.contact.email && (
+            <a href={'mailto:' + business.contact.email} class="top-link">
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              {business.contact.email}
+            </a>
+          )}
+        </div>
+      </div>
+    </div>
+  )}
+  <div class="main-nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        {logoUrl ? <img src={logoUrl} alt={business.name + ' logo'} class="logo-img" /> : <span class="logo-text">{business.name}</span>}
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        {business.contact.phone && (
+          <a href={'tel:' + business.contact.phone} class="nav-cta">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+            {business.contact.phone}
+          </a>
+        )}
+      </nav>
+    </div>
+  </div>
+</header>
+
+<style>
+  .top-bar { background: var(--color-dark); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 0.45rem 1.5rem; }
+  .top-bar-inner { max-width: var(--max-width); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .top-contacts { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+  .top-link { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; color: rgba(255,255,255,0.6); transition: color 0.15s; }
+  .top-link:hover { color: var(--color-accent); }
+  .site-header { position: sticky; top: 0; z-index: 100; }
+  .main-nav { background: var(--color-primary); box-shadow: 0 2px 16px rgba(0,0,0,0.3); }
+  .nav-inner { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+  .nav-logo { display: flex; align-items: center; flex-shrink: 0; }
+  .logo-img { height: 44px; width: auto; max-width: 160px; object-fit: contain; display: block; background: #fff; border-radius: 4px; padding: 4px 8px; }
+  .logo-text { font-family: 'Oswald', system-ui, sans-serif; font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; }
+  .nav-links { display: flex; align-items: center; gap: 0.125rem; }
+  .nav-links a { font-size: 0.82rem; font-weight: 600; color: rgba(255,255,255,0.8); padding: 0.5rem 0.875rem; border-radius: var(--radius); text-transform: uppercase; letter-spacing: 0.06em; transition: color 0.15s, background 0.15s; }
+  .nav-links a:hover { color: #fff; background: rgba(255,255,255,0.1); }
+  .nav-cta { background: var(--color-accent) !important; color: #fff !important; padding: 0.5rem 1.1rem !important; border-radius: var(--radius) !important; display: inline-flex !important; align-items: center; gap: 0.4rem; margin-left: 0.75rem; white-space: nowrap; }
+  .nav-cta:hover { opacity: 0.88 !important; }
+  .nav-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
+  .nav-toggle span { display: block; width: 24px; height: 2px; background: #fff; transition: transform 0.2s, opacity 0.2s; }
+  @media (max-width: 768px) {
+    .top-bar { display: none; }
+    .nav-toggle { display: flex; }
+    .nav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; align-items: flex-start; padding: 0.75rem 1.5rem 1.5rem; background: var(--color-primary); border-top: 1px solid rgba(255,255,255,0.1); gap: 0.125rem; box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+    .nav-links.open { display: flex; }
+    .nav-links a { width: 100%; }
+    .nav-cta { margin-left: 0 !important; margin-top: 0.5rem; }
+  }
+</style>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle') as HTMLButtonElement;
+  const links = document.getElementById('nav-links')!;
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  links.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => { links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+  });
+</script>

@@ -1,0 +1,10 @@
+{
+  "id": "florists",
+  "label": "Florists & Flower Shops",
+  "hero": {
+    "imageUrl": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=1600&auto=format&fit=crop",
+    "overlayOpacity": 0.5
+  },
+  "trustSignals": ["Same-Day Delivery", "Interflora Member", "Fresh Daily Stock"],
+  "keywords": ["florist", "flowers", "bouquet", "wedding", "arrangements"]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Business",
+  "description": "Data model for a small business website",
+  "type": "object",
+  "required": ["id", "name", "contact", "services"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique slug identifier, e.g. 'joes-plumbing'"
+    },
+    "name": {
+      "type": "string",
+      "description": "Business trading name"
+    },
+    "tagline": {
+      "type": "string",
+      "description": "Short marketing phrase shown on the homepage hero"
+    },
+    "established": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the business was founded, ISO 8601 (YYYY-MM-DD)"
+    },
+    "contact": {
+      "type": "object",
+      "required": ["email"],
+      "properties": {
+        "email": { "type": "string", "format": "email" },
+        "phone": { "type": "string" },
+        "website": { "type": "string", "format": "uri" }
+      }
+    },
+    "address": {
+      "type": "object",
+      "properties": {
+        "street": { "type": "string" },
+        "city": { "type": "string" },
+        "state": { "type": "string" },
+        "postcode": { "type": "string" },
+        "country": { "type": "string", "default": "Australia" }
+      }
+    },
+    "services": {
+      "type": "array",
+      "minItems": 1,
+      "description": "List of services offered",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "price": {
+            "type": "object",
+            "properties": {
+              "amount": { "type": "number" },
+              "unit": { "type": "string", "examples": ["per hour", "fixed", "from"] }
+            }
+          }
+        }
+      }
+    },
+    "about": {
+      "type": "string",
+      "description": "Short paragraph about the business for the About section"
+    },
+    "social": {
+      "type": "object",
+      "properties": {
+        "facebook": { "type": "string", "format": "uri" },
+        "instagram": { "type": "string", "format": "uri" },
+        "linkedin": { "type": "string", "format": "uri" }
+      }
+    },
+    "branding": {
+      "type": "object",
+      "description": "Visual identity — controls site colour scheme",
+      "properties": {
+        "primaryColor": { "type": "string", "examples": ["#2563eb"] },
+        "accentColor": { "type": "string", "examples": ["#f59e0b"] },
+        "logoUrl": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

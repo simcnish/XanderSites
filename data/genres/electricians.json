@@ -1,0 +1,10 @@
+{
+  "id": "electricians",
+  "label": "Electricians",
+  "hero": {
+    "imageUrl": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1600&auto=format&fit=crop",
+    "overlayOpacity": 0.7
+  },
+  "trustSignals": ["NICEIC Approved", "Part P Certified", "24/7 Emergency"],
+  "keywords": ["electrician", "electrical", "wiring", "fuse board", "lighting"]
+}

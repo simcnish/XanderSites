@@ -1,0 +1,71 @@
+---
+import business from '../data/business.json';
+
+const phone = business.contact.phone;
+const email = business.contact.email;
+---
+
+{(phone || email) && (
+  <div class="floating-cta">
+    {phone && (
+      <a href={`tel:${phone}`} class="cta-btn cta-call" aria-label={`Call ${phone}`}>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/>
+        </svg>
+        <span>Call Now</span>
+      </a>
+    )}
+    {email && (
+      <a href={`mailto:${email}`} class="cta-btn cta-email" aria-label={`Email ${email}`}>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+        </svg>
+        <span>Email Us</span>
+      </a>
+    )}
+  </div>
+)}
+
+<style>
+  .floating-cta {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 200;
+    padding: 0.75rem 1rem;
+    background: var(--color-bg);
+    border-top: 1px solid #e5e7eb;
+    gap: 0.75rem;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+  .cta-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 700;
+    transition: opacity 0.15s, transform 0.15s;
+  }
+  .cta-btn:active { transform: scale(0.97); }
+  .cta-call {
+    background: var(--color-primary);
+    color: #fff;
+  }
+  .cta-email {
+    background: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid #e5e7eb;
+  }
+
+  @media (max-width: 640px) {
+    .floating-cta { display: flex; }
+    /* push page content above the bar */
+    :global(body) { padding-bottom: 80px; }
+  }
+</style>

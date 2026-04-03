@@ -1,0 +1,45 @@
+{
+  "id": "osman-plumbing-heating",
+  "name": "Osman Plumbing & Heating Service Ltd",
+  "tagline": "Trusted, reliable plumbing with 15+ years of experience",
+  "established": "2014-01-01",
+  "contact": {
+    "email": "info@osmanplumbing.co.uk",
+    "phone": "07307 212742"
+  },
+  "address": {
+    "city": "Slough",
+    "state": "Berkshire",
+    "postcode": "SL1 3JS",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Boiler Repair & Servicing",
+      "description": "Expert diagnosis and repair of boiler faults, including remote support.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "Plumbing Repairs",
+      "description": "Leaks, pipe repairs, tap replacements, and general plumbing maintenance.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "Heating Installation",
+      "description": "Central heating system installation and upgrades.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "Osman Plumbing & Heating Service Ltd was founded in 2014 to provide a trusted and reliable plumbing service in the Slough and Datchet area. With over 15 years of hands-on experience and a near-perfect 4.97/5 rating across 99 reviews, we offer professional, friendly service every time.",
+  "ratings": {
+    "score": 4.97,
+    "reviewCount": 99,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Slough", "Datchet", "Windsor", "Berkshire"],
+  "branding": {
+    "primaryColor": "#1d4ed8",
+    "accentColor": "#eab308",
+    "logoUrl": "https://assets.trustatrader.com/logo.f191pd.view.zf7.jpg"
+  }
+}

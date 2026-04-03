@@ -1,0 +1,270 @@
+---
+import business from '../data/business.json';
+import genre from '../data/genre.json';
+const ratings = (business as any).ratings ?? null;
+const year = business.established ? new Date(business.established).getFullYear() : null;
+const age = year ? new Date().getFullYear() - year : null;
+const certifications: string[] = (business as any).certifications ?? [];
+const heroImageUrl: string = (genre as any).hero?.imageUrl ?? '';
+const heroVideoUrl: string = (genre as any).hero?.videoUrl ?? '';
+const overlayOpacity: number = (genre as any).hero?.overlayOpacity ?? 0.75;
+const logoUrl: string = (business as any).branding?.logoUrl ?? '';
+---
+
+<section class="hero">
+  {heroVideoUrl ? (
+    <video class="hero-video" autoplay loop muted playsinline aria-hidden="true"
+      poster={heroImageUrl || undefined}>
+      <source src={heroVideoUrl} type="video/mp4" />
+    </video>
+  ) : (
+    <div class="hero-bg" aria-hidden="true" style={heroImageUrl ? `background-image: url('${heroImageUrl}')` : ''}></div>
+  )}
+  <div class="hero-overlay" aria-hidden="true" style={`opacity: ${overlayOpacity}`}></div>
+
+  <div class="hero-content" data-reveal>
+    {logoUrl && (
+      <div class="hero-logo">
+        <img src={logoUrl} alt={business.name + ' logo'} />
+      </div>
+    )}
+    {certifications.length > 0 && (
+      <div class="hero-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        {certifications[0]}
+      </div>
+    )}
+    <h1>{business.name}</h1>
+    <p class="tagline">{business.tagline}</p>
+    <div class="hero-actions">
+      {business.contact.phone && (
+        <a href={'tel:' + business.contact.phone} class="btn btn-accent">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+          Call Us Now
+        </a>
+      )}
+      <a href="#contact" class="btn btn-outline">Get a Free Quote</a>
+    </div>
+  </div>
+
+  <!-- Stats strip at the bottom of the hero -->
+  <div class="hero-stats">
+    <div class="hero-stats-inner" data-reveal-group>
+      {age && (
+        <div class="hstat">
+          <span class="hstat-value">{age}+</span>
+          <span class="hstat-label">Years Experience</span>
+        </div>
+      )}
+      {ratings?.reviewCount && (
+        <div class="hstat">
+          <span class="hstat-value">{ratings.reviewCount.toLocaleString()}</span>
+          <span class="hstat-label">Happy Customers</span>
+        </div>
+      )}
+      {ratings?.score && (
+        <div class="hstat">
+          <span class="hstat-value">{ratings.score} ★</span>
+          <span class="hstat-label">Average Rating</span>
+        </div>
+      )}
+      <div class="hstat">
+        <span class="hstat-value">✓</span>
+        <span class="hstat-label">Fully Licensed &amp; Insured</span>
+      </div>
+      <div class="hstat">
+        <span class="hstat-value">24/7</span>
+        <span class="hstat-label">Emergency Response</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 6rem 1.5rem 0;
+    text-align: center;
+    color: #fff;
+  }
+
+  /* video background */
+  .hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* background: photo if provided, else branded gradient */
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(160deg,
+        color-mix(in srgb, var(--color-primary) 90%, black) 0%,
+        #0d1117 60%,
+        color-mix(in srgb, var(--color-primary) 40%, black) 100%
+      );
+    background-size: cover;
+    background-position: center;
+  }
+  /* dark overlay — opacity driven by genre config */
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: #0d1117;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero-logo {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.35), 0 2px 8px rgba(0,0,0,0.2);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-logo img {
+    height: 72px;
+    width: auto;
+    max-width: 260px;
+    object-fit: contain;
+    display: block;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  h1 {
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    /* accent underline on last word */
+    background: linear-gradient(180deg, #fff 60%, var(--color-accent) 60%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    padding-bottom: 0.1em;
+  }
+
+  .tagline {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    color: rgba(255,255,255,0.75);
+    max-width: 580px;
+    line-height: 1.65;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.15s;
+  }
+  .btn:hover { opacity: 0.88; transform: translateY(-2px); }
+  .btn-accent { background: var(--color-accent); color: #fff; }
+  .btn-outline { border: 2px solid rgba(255,255,255,0.5); color: #fff; }
+  .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+
+  /* Stats strip */
+  .hero-stats {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-stats-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .hstat {
+    flex: 1;
+    min-width: 140px;
+    padding: 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    border-right: 1px solid rgba(255,255,255,0.1);
+  }
+  .hstat:last-child { border-right: none; }
+  .hstat-value {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    line-height: 1;
+  }
+  .hstat-label {
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  @media (max-width: 640px) {
+    .hero { min-height: 85vh; padding-top: 4rem; }
+    h1 { -webkit-text-fill-color: #fff; background: none; }
+    .hstat { min-width: 120px; padding: 0.9rem 0.75rem; }
+    .hstat-value { font-size: 1.3rem; }
+  }
+</style>

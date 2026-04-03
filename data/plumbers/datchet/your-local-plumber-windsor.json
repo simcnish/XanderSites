@@ -1,0 +1,40 @@
+{
+  "id": "your-local-plumber-windsor",
+  "name": "Your Local Plumber Windsor",
+  "tagline": "24/7 emergency plumbing — always there when you need us",
+  "contact": {
+    "email": "info@yourlocalplumberwindsor.co.uk",
+    "phone": "07760 547 999",
+    "altPhone": "01753 373 156"
+  },
+  "address": {
+    "city": "Windsor",
+    "state": "Berkshire",
+    "postcode": "SL4 1AA",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Emergency Leak Repairs",
+      "description": "24/7 rapid response to burst pipes, leaks, and water damage.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    },
+    {
+      "name": "General Plumbing",
+      "description": "Tap repairs and replacements, toilet fixes, pipework, and more.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "Your Local Plumber Windsor provides 24/7 emergency plumbing services covering Slough, Datchet, Egham, Wraysbury, and all surrounding areas. With over 311 verified reviews and a 4.87/5 rating, we are trusted by hundreds of local homeowners.",
+  "ratings": {
+    "score": 4.87,
+    "reviewCount": 311,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["Windsor", "Datchet", "Slough", "Egham", "Wraysbury"],
+  "branding": {
+    "primaryColor": "#1e3a8a",
+    "accentColor": "#f59e0b",
+    "logoUrl": "https://assets.trustatrader.com/232.64rkk8.view.2m8.jpg"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ashtons-heating-plumbing",
+  "name": "Ashton's Heating & Plumbing",
+  "tagline": "Family-run heating and plumbing — experience you can trust",
+  "contact": {
+    "email": "info@ashtonsheating.co.uk",
+    "phone": "07360 266004"
+  },
+  "address": {
+    "city": "High Wycombe",
+    "state": "Buckinghamshire",
+    "postcode": "SL9 7QE",
+    "country": "United Kingdom"
+  },
+  "services": [
+    {
+      "name": "Heating Installation",
+      "description": "Central heating system installation, boiler fitting, and upgrades.",
+      "price": { "amount": 0, "unit": "quote required" }
+    },
+    {
+      "name": "Plumbing Repairs",
+      "description": "All general plumbing repairs and maintenance for domestic properties.",
+      "price": { "amount": 0, "unit": "call for quote" }
+    }
+  ],
+  "about": "Ashton's Heating & Plumbing is a family-run company with many years of experience serving Maidenhead, High Wycombe, and the surrounding area. With 358 verified reviews and a 4.94/5 rating, we take pride in delivering personal, professional service every time.",
+  "ratings": {
+    "score": 4.94,
+    "reviewCount": 358,
+    "source": "TrustATrader"
+  },
+  "serviceArea": ["High Wycombe", "Maidenhead", "Buckinghamshire", "Datchet"],
+  "branding": {
+    "primaryColor": "#92400e",
+    "accentColor": "#3b82f6",
+    "logoUrl": "https://assets.trustatrader.com/ashton-plumb-heat-logo-large.ppo4n3.view.ob8.jpg"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "xandersites",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.js",
+    "preview": "node scripts/preview-site.js",
+    "dev": "cd template && npx astro dev"
+  }
+}
