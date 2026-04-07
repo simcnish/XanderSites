@@ -8,7 +8,6 @@ const certifications: string[] = (business as any).certifications ?? [];
 const heroImageUrl: string = (genre as any).hero?.imageUrl ?? '';
 const heroVideoUrl: string = (genre as any).hero?.videoUrl ?? '';
 const overlayOpacity: number = (genre as any).hero?.overlayOpacity ?? 0.75;
-const logoUrl: string = (business as any).branding?.logoUrl ?? '';
 ---
 
 <section class="hero">
@@ -23,11 +22,6 @@ const logoUrl: string = (business as any).branding?.logoUrl ?? '';
   <div class="hero-overlay" aria-hidden="true" style={`opacity: ${overlayOpacity}`}></div>
 
   <div class="hero-content" data-reveal>
-    {logoUrl && (
-      <div class="hero-logo">
-        <img src={logoUrl} alt={business.name + ' logo'} />
-      </div>
-    )}
     {certifications.length > 0 && (
       <div class="hero-badge">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -134,23 +128,6 @@ const logoUrl: string = (business as any).branding?.logoUrl ?? '';
     align-items: center;
     gap: 1.5rem;
     padding-bottom: 3rem;
-  }
-
-  .hero-logo {
-    background: #ffffff;
-    border-radius: 8px;
-    padding: 0.75rem 1.5rem;
-    box-shadow: 0 8px 32px rgba(0,0,0,0.35), 0 2px 8px rgba(0,0,0,0.2);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .hero-logo img {
-    height: 72px;
-    width: auto;
-    max-width: 260px;
-    object-fit: contain;
-    display: block;
   }
 
   .hero-badge {

@@ -1,52 +1,59 @@
 {
-  "id": "your-local-plumber-windsor",
-  "name": "Your Local Plumber Windsor",
-  "tagline": "24/7 emergency plumbing — always there when you need us",
+  "id": "shoosmith-heating-plumbing",
+  "name": "Shoosmith Heating & Plumbing",
+  "tagline": "Heating system specialists serving Surrey and the South East",
   "contact": {
-    "email": "info@yourlocalplumberwindsor.co.uk",
-    "phone": "07760 547 999",
-    "altPhone": "01753 373 156"
+    "email": "info@shoosmiths-plumbing.co.uk",
+    "phone": "07307 210819"
   },
   "address": {
-    "city": "Windsor",
-    "state": "Berkshire",
-    "postcode": "SL4 1AA",
+    "city": "Chertsey",
+    "state": "Surrey",
+    "postcode": "KT16 0JH",
     "country": "United Kingdom"
   },
   "services": [
     {
-      "name": "Emergency Leak Repairs",
-      "description": "24/7 rapid response to burst pipes, leaks, and water damage.",
+      "name": "Heating System Upgrades",
+      "description": "Modernisation and upgrade of existing heating systems for improved efficiency.",
       "price": {
         "amount": 0,
-        "unit": "call for quote"
+        "unit": "quote required"
       }
     },
     {
-      "name": "General Plumbing",
-      "description": "Tap repairs and replacements, toilet fixes, pipework, and more.",
+      "name": "Heating Repairs",
+      "description": "Diagnosis and repair of central heating faults, boilers, and radiators.",
       "price": {
         "amount": 0,
         "unit": "call for quote"
       }
     }
   ],
-  "about": "Your Local Plumber Windsor provides 24/7 emergency plumbing services covering Slough, Datchet, Egham, Wraysbury, and all surrounding areas. With over 311 verified reviews and a 4.87/5 rating, we are trusted by hundreds of local homeowners.",
+  "about": "Shoosmith Heating & Plumbing operates within a 15-mile radius of Chertsey, covering Guildford, Woking, Staines, Egham, and the wider Surrey area including Datchet. Rated 4.94/5 from 85 verified reviews, we specialise in high-quality heating system work.",
   "ratings": {
-    "score": 4.87,
-    "reviewCount": 311,
+    "score": 4.94,
+    "reviewCount": 85,
     "source": "TrustATrader"
   },
   "serviceArea": [
-    "Windsor",
-    "Datchet",
-    "Slough",
+    "Chertsey",
+    "Guildford",
+    "Woking",
+    "Staines",
     "Egham",
-    "Wraysbury"
+    "Datchet",
+    "Surrey"
   ],
   "branding": {
-    "primaryColor": "#1e3a8a",
+    "primaryColor": "#4f46e5",
     "accentColor": "#f59e0b",
-    "logoUrl": "https://assets.trustatrader.com/232.64rkk8.view.2m8.jpg"
+    "logoUrl": "https://assets.trustatrader.com/shoosmith-logo-crop.vflgkr.view.zrf.jpg"
+  },
+  "_meta": {
+    "status": "prospect",
+    "pitchSentAt": null,
+    "activatedAt": null,
+    "expiredAt": null
   }
 }

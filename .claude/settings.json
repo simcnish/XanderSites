@@ -20,7 +20,16 @@
       "Bash(start \"\" \"https://www.pexels.com/video/a-person-doing-plumbing-7584762/\")",
       "Bash(node scripts/build-site.js \"plumbers/datchet/0800-homefix\")",
       "Bash(node scripts/build-site.js \"plumbers/datchet/your-local-plumber-windsor\")",
-      "Bash(curl -s -o /dev/null -w \"Port 4000: %{http_code}\\\\n\" \"http://localhost:4000/\")"
+      "Bash(curl -s -o /dev/null -w \"Port 4000: %{http_code}\\\\n\" \"http://localhost:4000/\")",
+      "Bash(npx wrangler:*)",
+      "Bash(curl -s 'https://api.cloudflare.com/client/v4/zones/f55aa3a58faad7a42384f25ed04ada33/dns_records?per_page=100' -H 'Authorization: Bearer 4pn1XcbwHtTFnHMp1yUDOc7BDfN8lTFSWVebkoFkQ8o.aeJSweRsO7Prz47DPDFl1l5q78eRSNQC8xSJQ-eyM3Y')",
+      "Read(//c/Users/0122645/AppData/Roaming/xdg.config/.wrangler/config/**)",
+      "Read(//c/Users/0122645/.wrangler/config/**)",
+      "Bash(node scripts/deploy-site.js plumbers/datchet/0800-homefix 0800-homefix)",
+      "Bash(curl -s \"https://dns.google/resolve?name=cph-plumbing.mcnish.co.uk&type=CNAME\")",
+      "Bash(curl -s \"https://dns.google/resolve?name=cph-plumbing.mcnish.co.uk&type=A\")",
+      "Bash(curl -s \"https://dns.google/resolve?name=mcnish.co.uk&type=NS\")",
+      "Read(//c/Users/0122645/Downloads/**)"
     ]
   }
 }

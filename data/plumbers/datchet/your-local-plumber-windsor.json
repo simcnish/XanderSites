@@ -36,5 +36,11 @@
     "primaryColor": "#1e3a8a",
     "accentColor": "#f59e0b",
     "logoUrl": "https://assets.trustatrader.com/232.64rkk8.view.2m8.jpg"
+  },
+  "_meta": {
+    "status": "prospect",
+    "pitchSentAt": null,
+    "activatedAt": null,
+    "expiredAt": null
   }
 }

@@ -40,5 +40,11 @@
     "primaryColor": "#dc2626",
     "accentColor": "#1e40af",
     "logoUrl": "https://assets.trustatrader.com/tyrone.j83o4u.view.zmo.jpg"
+  },
+  "_meta": {
+    "status": "prospect",
+    "pitchSentAt": null,
+    "activatedAt": null,
+    "expiredAt": null
   }
 }

@@ -81,6 +81,37 @@
         "accentColor": { "type": "string", "examples": ["#f59e0b"] },
         "logoUrl": { "type": "string", "format": "uri" }
       }
+    },
+    "_meta": {
+      "type": "object",
+      "description": "Operational metadata for lifecycle tracking and automation",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["prospect", "active", "suspended", "expired"],
+          "default": "prospect",
+          "description": "Lifecycle state of the site"
+        },
+        "deployedUrl": {
+          "type": "string",
+          "description": "Live URL, e.g. https://cph-plumbing.mcnish.co.uk"
+        },
+        "pitchSentAt": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO timestamp when pitch email was last sent"
+        },
+        "activatedAt": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO timestamp when business signed up and paid"
+        },
+        "expiredAt": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO timestamp when site was taken down"
+        }
+      }
     }
   }
 }

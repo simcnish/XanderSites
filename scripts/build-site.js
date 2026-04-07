@@ -67,6 +67,11 @@ if (business.id !== businessId) {
   business.id = businessId;
 }
 
+const siteStatus = business._meta?.status;
+if (siteStatus === 'expired' || siteStatus === 'suspended') {
+  console.warn(`WARN: Building a site with status "${siteStatus}" — this site may have been taken down intentionally.`);
+}
+
 // ── 3. Load genre config ──────────────────────────────────────────────────────
 
 const genrePath = resolve(ROOT, 'data', 'genres', `${genre}.json`);

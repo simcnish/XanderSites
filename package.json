@@ -6,6 +6,11 @@
   "scripts": {
     "build": "node scripts/build-site.js",
     "preview": "node scripts/preview-site.js",
+    "publish": "node scripts/publish-site.js",
+    "deploy": "node scripts/deploy-site.js",
     "dev": "cd template && npx astro dev"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0"
   }
 }

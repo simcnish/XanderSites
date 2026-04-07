@@ -35,5 +35,11 @@
     "primaryColor": "#92400e",
     "accentColor": "#3b82f6",
     "logoUrl": "https://assets.trustatrader.com/ashton-plumb-heat-logo-large.ppo4n3.view.ob8.jpg"
+  },
+  "_meta": {
+    "status": "prospect",
+    "pitchSentAt": null,
+    "activatedAt": null,
+    "expiredAt": null
   }
 }

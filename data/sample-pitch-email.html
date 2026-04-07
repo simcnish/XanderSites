@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Website, Done Right – Murray's Plumbing</title>
+  <title>Your Website, Done Right – {{BUSINESS_NAME}}</title>
   <style>
     body {
       margin: 0;
@@ -148,16 +148,16 @@
 
     <!-- Header -->
     <div class="header">
-      <h1><span>[Your Business Name]</span> &nbsp;·&nbsp; Web Design for Local Business</h1>
+      <h1><span>{{BUSINESS_NAME}}</span> &nbsp;·&nbsp; Web Design for Local Business</h1>
     </div>
 
     <!-- Body -->
     <div class="body">
 
-      <p>Hi Murray,</p>
+      <p>Hi {{OWNER_FIRST_NAME}},</p>
 
       <p>
-        <span class="name">Murray's Plumbing</span> has been earning trust in Geelong since 2008 —
+        <span class="name">{{BUSINESS_NAME}}</span> has been earning trust in {{LOCATION}}{{ESTABLISHED_PHRASE}} —
         but is your website doing the same job for you?
       </p>
 
@@ -170,21 +170,21 @@
         <h2>What we'd build for you</h2>
         <ul>
           <li>Mobile-friendly site that loads fast on any device</li>
-          <li>Your services &amp; pricing clearly laid out — Emergency Repairs, Hot Water, Drain Cleaning &amp; more</li>
+          <li>Your services clearly laid out — {{SERVICES_INLINE}}</li>
           <li>Click-to-call button and contact form for instant leads</li>
-          <li>Google-ready setup so Geelong locals can find you</li>
+          <li>Google-ready setup so {{LOCATION}} locals can find you</li>
           <li>Easy for you to update — no tech skills needed</li>
         </ul>
       </div>
 
       <div class="callout">
         <strong>Already have a head start.</strong>
-        We've put together a sample page based on Murray's Plumbing — your services,
-        your branding, your story. Reply to this email and we'll send you the preview link.
+        We've put together a sample page based on {{BUSINESS_NAME}} — your services,
+        your branding, your story. <a href="{{PREVIEW_URL}}" style="color:#3730a3;">View your free preview here.</a>
       </div>
 
       <div class="cta-block">
-        <a class="cta-button" href="mailto:[your-email]?subject=Website enquiry – Murray's Plumbing">
+        <a class="cta-button" href="mailto:{{OWNER_EMAIL}}?subject=Website enquiry – {{BUSINESS_NAME}}">
           See Your Free Preview
         </a>
         <p class="cta-note">No commitment. No jargon. Just a look at what's possible.</p>
@@ -192,10 +192,10 @@
 
       <p class="signoff">
         Cheers,<br />
-        <span class="agency">[Your Name]</span><br />
-        [Your Business Name]<br />
-        <a href="mailto:[your-email]" style="color:#6366f1;">[your-email]</a> &nbsp;|&nbsp;
-        <a href="[your-website]" style="color:#6366f1;">[your-website]</a>
+        <span class="agency">{{OWNER_NAME}}</span><br />
+        {{OWNER_AGENCY}}<br />
+        <a href="mailto:{{OWNER_EMAIL}}" style="color:#6366f1;">{{OWNER_EMAIL}}</a> &nbsp;|&nbsp;
+        <a href="{{OWNER_WEBSITE}}" style="color:#6366f1;">{{OWNER_WEBSITE}}</a>
       </p>
 
     </div>
@@ -203,7 +203,7 @@
     <!-- Footer -->
     <div class="footer">
       <p>You received this because your business details are publicly listed.</p>
-      <p><a href="mailto:[your-email]?subject=Unsubscribe">Unsubscribe</a></p>
+      <p><a href="mailto:{{OWNER_EMAIL}}?subject=Unsubscribe">Unsubscribe</a></p>
     </div>
 
   </div>
